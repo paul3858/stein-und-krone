@@ -1,0 +1,9 @@
+[gd_scene load_steps=4 format=3]
+[ext_resource type="Script" path="res://visual_lab.gd" id="1_lab"]
+[ext_resource type="Resource" path="res://stone_presentation.tres" id="2_presentation"]
+[ext_resource type="Resource" path="res://polish_profile.tres" id="3_polish"]
+
+[node name="VisualTest" type="Node3D"]
+script = ExtResource("1_lab")
+presentation = ExtResource("2_presentation")
+polish = ExtResource("3_polish")

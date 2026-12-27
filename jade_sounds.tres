@@ -1,0 +1,35 @@
+[gd_resource type="Resource" load_steps=15 format=3]
+
+[ext_resource type="Resource" path="res://audio/piece_banks/jade.res" id="piece_bank"]
+
+[ext_resource type="Script" path="res://sound_set.gd" id="script"]
+[ext_resource type="AudioStream" path="res://audio/themes/jade_tritt.wav" id="0"]
+[ext_resource type="AudioStream" path="res://audio/themes/jade_schaben.wav" id="1"]
+[ext_resource type="AudioStream" path="res://audio/themes/jade_kontakt.wav" id="2"]
+[ext_resource type="AudioStream" path="res://audio/themes/jade_splitter.wav" id="3"]
+[ext_resource type="AudioStream" path="res://audio/themes/jade_umwandlung.wav" id="4"]
+[ext_resource type="AudioStream" path="res://audio/themes/jade_matt.wav" id="5"]
+[ext_resource type="AudioStream" path="res://audio/themes/jade_damenbruch.wav" id="6"]
+[ext_resource type="AudioStream" path="res://audio/themes/jade_ambience.wav" id="7"]
+[ext_resource type="AudioStream" path="res://audio/themes/jade_schach.wav" id="8"]
+[ext_resource type="AudioStream" path="res://audio/themes/jade_rochade.wav" id="9"]
+[ext_resource type="AudioStream" path="res://audio/themes/jade_auftritt.wav" id="10"]
+[ext_resource type="AudioStream" path="res://audio/themes/jade_sieg.wav" id="11"]
+
+[resource]
+script = ExtResource("script")
+piece_bank = ExtResource("piece_bank")
+clips = Dictionary[String, AudioStream]({
+"tritt": ExtResource("0"),
+"schaben": ExtResource("1"),
+"kontakt": ExtResource("2"),
+"splitter": ExtResource("3"),
+"umwandlung": ExtResource("4"),
+"matt": ExtResource("5"),
+"damenbruch": ExtResource("6"),
+"auftritt": ExtResource("10"),
+"schach": ExtResource("8"),
+"rochade": ExtResource("9"),
+"sieg": ExtResource("11")
+})
+ambience = ExtResource("7")

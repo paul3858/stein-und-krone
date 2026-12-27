@@ -1,0 +1,97 @@
+[gd_resource type="Resource" load_steps=16 format=3]
+
+[ext_resource type="Script" path="res://presentation_pack.gd" id="1"]
+[ext_resource type="Script" path="res://ornament_palette.gd" id="2"]
+[ext_resource type="Script" path="res://ornament_winter_stage.gd" id="3"]
+[ext_resource type="Script" path="res://theme_skin.gd" id="4"]
+[ext_resource type="Script" path="res://coral_hall.gd" id="5"]
+[ext_resource type="Script" path="res://stone_camera.gd" id="6"]
+[ext_resource type="Resource" path="res://coral_sounds.tres" id="7"]
+[ext_resource type="Resource" path="res://stone_motions.tres" id="8"]
+
+
+[ext_resource type="Script" path="res://cinematic_profile.gd" id="11_cinematics"]
+
+[ext_resource type="Script" path="res://menu_example.gd" id="12_example"]
+[ext_resource type="Texture2D" path="res://menu_previews/coral.res" id="10_portrait"]
+[ext_resource type="Resource" path="res://menu_previews/coral_example.res" id="13_clip"]
+
+[sub_resource type="Resource" id="MenuExample"]
+script = ExtResource("12_example")
+position = "7k/8/8/2n5/4B3/8/1p6/7K b - - 0 1"
+move = "b2b1q"
+caption = "Korallensplitter begleiten den Zug"
+seconds = 1.98
+angle = -28.0
+sweep = 14.0
+
+[sub_resource type="Resource" id="Closeups"]
+script = ExtResource("11_cinematics")
+response = 3
+queen_approach = 16.0
+queen_follow_yaw = -22.0
+queen_follow_height = 0.07
+queen_follow_distance = 0.18
+queen_hold = 0.012
+rook_approach = 13.0
+rook_follow_yaw = -13.0
+rook_follow_height = 0.03
+promotion_orbit = -19.0
+promotion_rise = 0.42
+mate_pan = 28.0
+mate_drop = 0.13
+
+[sub_resource type="Resource" id="Finish"]
+script = ExtResource("2")
+theme = 1
+ornament = 0
+facets = 5
+locations = PackedStringArray("Riffbogen", "Korallenkrone", "Perlenkapelle", "Muschelbucht", "Riffthron")
+effect = Color(0.1608, 0.8392, 0.7490, 1)
+material_light = Color(0.1608, 0.8392, 0.7490, 1)
+light_stone = Color(0.9137, 0.7216, 0.5490, 1)
+dark_stone = Color(0.1961, 0.3922, 0.4667, 1)
+light_metal = Color(0.7333, 0.5961, 0.4157, 1)
+dark_metal = Color(0.5804, 0.7294, 0.7804, 1)
+light_tile = Color(0.9137, 0.7216, 0.5490, 1)
+dark_tile = Color(0.1961, 0.3922, 0.4667, 1)
+plinth = Color(0.0784, 0.2235, 0.2627, 1)
+inlay = Color(0.1608, 0.8392, 0.7490, 1)
+floor_dark = Color(0.0784, 0.2235, 0.2627, 1)
+floor_light = Color(0.1961, 0.3922, 0.4667, 1)
+key_color = Color(0.9804, 0.9647, 0.9137, 1)
+fill_color = Color(0.4824, 0.8196, 0.8824, 1)
+ambient_color = Color(0.5176, 0.6902, 0.7725, 1)
+key_energy = 1.23
+fill_energy = 0.43
+ambient_energy = 0.53
+piece_roughness = 0.36
+tile_roughness = 0.5
+edge_emission = 0.13
+exposure = 1.04
+large_fragments = 18
+landing_fragments = 3
+break_timing = 1.15
+screen_reflections = false
+
+[resource]
+script = ExtResource("1")
+menu_example = SubResource("MenuExample")
+menu_clip = ExtResource("13_clip")
+menu_portrait = ExtResource("10_portrait")
+closeups = SubResource("Closeups")
+menu_summary = "Verzweigte Korallenkronen, Perlknospen und ein Riff aus Röhrenschwämmen."
+id = "coral"
+display_name = "Korallenriff"
+palette = SubResource("Finish")
+ui_accent = Color(0.1608, 0.8392, 0.7490, 1)
+ui_surface = Color(0.0784, 0.2235, 0.2627, 1)
+motions = ExtResource("8")
+sounds = ExtResource("7")
+stage_script = ExtResource("3")
+skin_script = ExtResource("4")
+arena_script = ExtResource("5")
+camera_script = ExtResource("6")
+
+
+

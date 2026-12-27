@@ -1,0 +1,31 @@
+[gd_resource type="Resource" load_steps=11 format=3]
+
+[ext_resource type="Resource" path="res://audio/piece_banks/forest.res" id="piece_bank"]
+
+[ext_resource type="Script" path="res://sound_set.gd" id="1"]
+[ext_resource type="AudioStreamWAV" path="res://audio/wald_tritt.res" id="2"]
+[ext_resource type="AudioStreamWAV" path="res://audio/wald_wurzeln.res" id="3"]
+[ext_resource type="AudioStreamWAV" path="res://audio/wald_laub.res" id="4"]
+[ext_resource type="AudioStreamWAV" path="res://audio/wald_quellklang.res" id="5"]
+[ext_resource type="AudioStreamWAV" path="res://audio/wald_eichenhall.res" id="6"]
+[ext_resource type="AudioStreamWAV" path="res://audio/wald_knospe.res" id="7"]
+[ext_resource type="AudioStreamWAV" path="res://audio/wald_wind.res" id="8"]
+[ext_resource type="AudioStreamWAV" path="res://audio/wald_treffer.res" id="9"]
+
+[resource]
+script = ExtResource("1")
+piece_bank = ExtResource("piece_bank")
+clips = Dictionary[String, AudioStream]({
+"tritt": ExtResource("2"),
+"schaben": ExtResource("3"),
+"kontakt": ExtResource("9"),
+"splitter": ExtResource("4"),
+"schach": ExtResource("5"),
+"rochade": ExtResource("3"),
+"umwandlung": ExtResource("7"),
+"matt": ExtResource("6"),
+"auftritt": ExtResource("2"),
+"sieg": ExtResource("5"),
+"damenbruch": ExtResource("6")
+})
+ambience = ExtResource("8")

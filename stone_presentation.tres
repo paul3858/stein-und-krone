@@ -1,0 +1,51 @@
+[gd_resource type="Resource" load_steps=18 format=3]
+[ext_resource type="Script" path="res://presentation_pack.gd" id="1"]
+[ext_resource type="Script" path="res://stone_palette.gd" id="2"]
+[ext_resource type="Script" path="res://chess_stage.gd" id="3"]
+[ext_resource type="Script" path="res://stone_skin.gd" id="4"]
+[ext_resource type="Script" path="res://stone_hall.gd" id="5"]
+[ext_resource type="Script" path="res://stone_camera.gd" id="6"]
+[ext_resource type="Resource" path="res://stone_sounds.tres" id="7"]
+[ext_resource type="Resource" path="res://stone_motions.tres" id="8"]
+[ext_resource type="Script" path="res://arena_set.gd" id="9"]
+
+[ext_resource type="Texture2D" path="res://menu_previews/stone.res" id="10_portrait"]
+[ext_resource type="Script" path="res://cinematic_profile.gd" id="11_cinematics"]
+
+[ext_resource type="Script" path="res://menu_example.gd" id="12_example"]
+[ext_resource type="Resource" path="res://menu_previews/stone_example.res" id="13_clip"]
+
+[sub_resource type="Resource" id="MenuExample"]
+script = ExtResource("12_example")
+position = "7k/8/8/6p1/4q3/2B5/5N2/K7 w - - 0 1"
+move = "f2e4"
+caption = "Springer schlägt Dame"
+seconds = 1.58
+angle = 29.0
+sweep = -10.0
+
+[sub_resource type="Resource" id="Cinematics_stone"]
+script = ExtResource("11_cinematics")
+match_room_cut = true
+
+[sub_resource type="Resource" id="Palette_stone"]
+script = ExtResource("2")
+
+[sub_resource type="Resource" id="Arena_stone"]
+script = ExtResource("9")
+
+[resource]
+script = ExtResource("1")
+menu_example = SubResource("MenuExample")
+menu_clip = ExtResource("13_clip")
+closeups = SubResource("Cinematics_stone")
+menu_portrait = ExtResource("10_portrait")
+menu_summary = "Geschnittener Stein und warmes Messing in der alten Königshalle."
+palette = SubResource("Palette_stone")
+motions = ExtResource("8")
+sounds = ExtResource("7")
+arenas = SubResource("Arena_stone")
+stage_script = ExtResource("3")
+skin_script = ExtResource("4")
+arena_script = ExtResource("5")
+camera_script = ExtResource("6")

@@ -1,0 +1,32 @@
+[gd_resource type="Resource" load_steps=11 format=3]
+
+[ext_resource type="Resource" path="res://audio/piece_banks/forge.res" id="piece_bank"]
+
+[ext_resource type="Script" path="res://sound_set.gd" id="1"]
+[ext_resource type="AudioStreamWAV" path="res://audio/forge_tritt.res" id="2"]
+[ext_resource type="AudioStreamWAV" path="res://audio/forge_schaben.res" id="3"]
+[ext_resource type="AudioStreamWAV" path="res://audio/forge_kontakt.res" id="4"]
+[ext_resource type="AudioStreamWAV" path="res://audio/forge_splitter.res" id="5"]
+[ext_resource type="AudioStreamWAV" path="res://audio/forge_umwandlung.res" id="6"]
+[ext_resource type="AudioStreamWAV" path="res://audio/forge_matt.res" id="7"]
+[ext_resource type="AudioStreamWAV" path="res://audio/forge_ambience.res" id="8"]
+[ext_resource type="AudioStreamWAV" path="res://audio/forge_damenbruch.res" id="9"]
+
+[resource]
+script = ExtResource("1")
+piece_bank = ExtResource("piece_bank")
+clips = Dictionary[String, AudioStream]({
+"tritt": ExtResource("2"),
+"schaben": ExtResource("3"),
+"kontakt": ExtResource("4"),
+"splitter": ExtResource("5"),
+"umwandlung": ExtResource("6"),
+"matt": ExtResource("7"),
+"damenbruch": ExtResource("9"),
+"auftritt": ExtResource("2"),
+"schach": ExtResource("6"),
+"rochade": ExtResource("3"),
+"sieg": ExtResource("6")
+})
+ambience = ExtResource("8")
+

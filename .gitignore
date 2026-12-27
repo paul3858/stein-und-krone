@@ -1,0 +1,8 @@
+.godot/
+
+# Lokale Laufzeitdaten
+studio-office/data/*
+!studio-office/data/.gitignore
+*.log
+*.zip
+
